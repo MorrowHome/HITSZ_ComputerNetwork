@@ -1,0 +1,6 @@
+[submodule "net-lab"]
+	path = net-lab
+	url = https://git.cs-lab.top/cslab/net-lab.git
+[submodule "comp-network"]
+	path = comp-network
+	url = https://git.cs-lab.top/cslab/comp-network.git
